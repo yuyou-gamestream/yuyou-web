@@ -1,0 +1,7 @@
+{
+  "debug": true,
+  "endpoints": {
+    "default": "http://127.0.0.1:5141"
+  },
+  "defaultEndpoint": "default"
+}
